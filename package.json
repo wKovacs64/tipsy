@@ -38,8 +38,8 @@
     "use-local-storage-state": "20.0.0"
   },
   "devDependencies": {
-    "@babel/core": "8.1.4",
-    "@babel/plugin-syntax-jsx": "8.0.1",
+    "@babel/core": "8.1.5",
+    "@babel/plugin-syntax-jsx": "8.1.5",
     "@playwright/test": "1.65.2",
     "@rolldown/plugin-babel": "0.3.2",
     "@tailwindcss/vite": "4.3.5",
