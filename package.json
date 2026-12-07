@@ -30,8 +30,8 @@
     "typecheck": "tsc"
   },
   "dependencies": {
-    "@fontsource/bagel-fat-one": "5.3.0",
-    "@fontsource/figtree": "5.3.0",
+    "@fontsource/bagel-fat-one": "5.3.1",
+    "@fontsource/figtree": "5.3.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "tailwindcss": "4.3.5",
