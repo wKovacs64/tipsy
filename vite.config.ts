@@ -1,7 +1,7 @@
 import { defineConfig } from "vite";
 import tailwindcss from "@tailwindcss/vite";
 import { VitePWA } from "vite-plugin-pwa";
-import gitCommit from "git-current-commit";
+import { execSync } from "node:child_process";
 import babel from "@rolldown/plugin-babel";
 import react, { reactCompilerPreset } from "@vitejs/plugin-react";
 
@@ -20,7 +20,7 @@ export default defineConfig({
       transformIndexHtml(html) {
         return html.replace(
           /(<html[^>]*)(>)/i,
-          `$1 data-commit="${gitCommit.sync()}"$2`,
+          `$1 data-commit="${execSync("git rev-parse HEAD", { encoding: "utf8" }).trim()}"$2`,
         );
       },
     },
