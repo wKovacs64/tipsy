@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       '@fontsource/bagel-fat-one':
-        specifier: 6.0.0
-        version: 6.0.0
+        specifier: 6.0.1
+        version: 6.0.1
       '@fontsource/figtree':
         specifier: 6.0.0
         version: 6.0.0
@@ -907,8 +907,8 @@ packages:
     resolution: {integrity: sha512-IkO+/KEUvwbVpiURZg+P7zF74z5Jxe0UgJxVni+RtoHQ6IZieXaO02kmadomap/q+l6bc/jdPGGqTjhuZnuz1Q==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
-  '@fontsource/bagel-fat-one@6.0.0':
-    resolution: {integrity: sha512-DyepbDRbXiIOWNAun+s4kiDwmJDQTBWqolMuQo6FR1U6zKPKUxEZLRNyiU9hIf6ivnyHiELSqKUqysB/V9zxjg==}
+  '@fontsource/bagel-fat-one@6.0.1':
+    resolution: {integrity: sha512-xCZfeAQYPfZaJkfEWliBnusmTdk5YRwzoZc55MSagQuAQDxmrDN9qaFQFL0qYiIVEHpLpr1PfuVaAtuSF5zGiQ==}
 
   '@fontsource/figtree@6.0.0':
     resolution: {integrity: sha512-qAaaYOwszFue0MxyERWRa5lOS2hm3IvI9NlqZReowS75QWwb1Z4YaGs8NwCcnUoOCqilxNm+0aAWImDdDiy/WQ==}
@@ -4173,7 +4173,7 @@ snapshots:
       '@eslint/core': 1.2.1
       levn: 0.4.1
 
-  '@fontsource/bagel-fat-one@6.0.0': {}
+  '@fontsource/bagel-fat-one@6.0.1': {}
 
   '@fontsource/figtree@6.0.0': {}
 
